@@ -30,3 +30,7 @@ Rozcestník bloku **WMS** převedeného z OneNote.
 ## Nový android
 
 - [[Návody/WMS/Aktualizace termilálů|Aktualizace termilálů]]
+
+## Konec roku a inventura
+
+- [[Návody/WMS/Konec roku – zastavení objednávek do WMS a inventura|Konec roku – zastavení objednávek do WMS a inventura]]
