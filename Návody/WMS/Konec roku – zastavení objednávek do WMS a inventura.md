@@ -79,12 +79,12 @@ Datum se nastavuje předem. Objednávky vystavené po tomto dni systém do WMS s
 
 ### Vypnutí zálohovacího jobu
 
-7. V SQL Server Management Studiu se připojíme k serveru s databází `NETTOControl`. Otevřeme **SQL Server Agent → Jobs**, klikneme pravým tlačítkem na job **BackupNetto** a zvolíme **Disable**.
+7. Na serveru VM26, kde běží databáze `NETTOControl`, se v SQL Server Management Studiu připojíme k SQL Serveru. Otevřeme **SQL Server Agent → Jobs**, klikneme pravým tlačítkem na job **BackupNetto** a zvolíme **Disable**.
 8. Kontrola: v **SQL Server Agent → Job Activity Monitor** má job BackupNetto ve sloupci **Enabled** hodnotu **No**.
 
 ### Zálohy databáze NETTOControl
 
-Podle pokynů Veroniky zálohujeme databázi `NETTOControl` dvakrát a zálohy zkopírujeme na plochu serveru VM26:
+Databáze `NETTOControl` běží na serveru VM26. Podle pokynů Veroniky ji zálohujeme dvakrát a zálohy zkopírujeme na plochu serveru VM26:
 
 | Kdy | Soubor |
 |---|---|
@@ -139,8 +139,8 @@ WITH CHECKSUM;
 
 #### Zkopírování zálohy na plochu VM26
 
-1. V Průzkumníku na serveru s databází `NETTOControl` otevřeme výchozí složku záloh.
-2. Soubor `.bak` zkopírujeme na plochu serveru VM26.
+1. Na serveru VM26 otevřeme v Průzkumníku výchozí složku záloh.
+2. Soubor `.bak` zkopírujeme na plochu téhož serveru.
 3. Ověříme, že kopie má stejnou velikost jako originál.
 
 ## Postup 3: Po inventuře
