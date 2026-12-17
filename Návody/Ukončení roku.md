@@ -18,10 +18,25 @@ tags:
 
 ## 2. Vypnutí automatického zasílání
 
-Každou úlohu vypni před prvním během, který má během dovolené odpadnout.
+U obou úloh posuň začátek platnosti před prvním spuštěním, které má během dovolené odpadnout.
 
-- [ ] **Storna** – v databázovém agentovi vypnout úlohu (JOB) pro automatické zasílání storen. Spouští se **denně ve 12:00**.
+- [ ] **Storna** – v SQL Server Agentu nastavit datum obnovení automatického zasílání storen podle pokynů JW.
 - [ ] **Upomínky z Money** – u obou akcí v [[Návody/CSW automatik/CSW automatik – přehled|CSW automatiku]] posunout začátek platnosti podle pokynů JW. Upomínky se odesílají **každé pondělí**.
+
+### Pozastavení automatického zasílání storen
+
+1. V **SQL Server Management Studiu (SSMS)** se připoj k instanci `mssql.nobilis.local\MoneyS4`.
+2. V **Object Exploreru** rozbal **SQL Server Agent → Jobs**. Klikni pravým tlačítkem na úlohu **Stornování objednávek a ZF** a vyber **Properties**.
+
+   ![[Návody/Money S4/_přílohy/Storna-01-SQL-Agent.webp]]
+
+3. V okně **Job Properties** vyber vlevo **Schedules**. V seznamu **Schedule list** dvakrát klikni na zobrazený řádek. Otevře se okno **Job Schedule Properties**.
+4. Dole v části **Duration** nastav **Start date** na datum obnovení storen podle pokynů JW. Datum **11. 1. 2027** je pouze příklad.
+
+   ![[Návody/Money S4/_přílohy/Storna-02-Start-date.webp]]
+
+5. Zkontroluj zadané datum. Ostatní nastavení ponech beze změny.
+6. Potvrď **OK** v okně **Job Schedule Properties** a poté znovu **OK** v okně **Job Properties**.
 
 ### Pozastavení upomínek z Money pro ČR a SR
 
