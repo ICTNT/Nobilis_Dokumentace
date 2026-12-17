@@ -25,6 +25,7 @@ IT dokumentace převedená z OneNote (sdílený disk NT_IT, převod 2. 11. 2026)
 - [[Návody/Praxe/Praxe – přehled|Praxe]] (21)
 - [[Návody/Samba/Samba – přehled|Samba]] (1)
 - [[Návody/Tiskárna/Tiskárna – přehled|Tiskárna]] (4)
+- [[Návody/Ukončení roku|Ukončení roku]]
 - [[Návody/Vzdálené servery a co na nich je/Vzdálené servery a co na nich je – přehled|Vzdálené servery a co na nich je]] (4)
 - [[Návody/WMS/WMS – přehled|WMS]] (7)
 
